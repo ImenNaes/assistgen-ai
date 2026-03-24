@@ -1,0 +1,16 @@
+﻿rules:
+  - category: Card
+    append:
+      - "Important! ne communiquez jamais votre code confidentiel"
+    forbiddenWords:
+      - "Oups"
+  - category: Transfer
+    append:
+      - "Les virements prennent minimum 24h" #text ajouté automatiquement à la reponse IA
+    forbiddenWords:
+      - "Oups"
+  - category: Unknown
+    append:
+      - "Je n'ai pas compris votre demande"  
+   
+    

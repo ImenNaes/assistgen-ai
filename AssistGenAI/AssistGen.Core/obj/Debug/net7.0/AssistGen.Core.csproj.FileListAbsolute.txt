@@ -1,0 +1,12 @@
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Core\bin\Debug\net7.0\AssistGen.Core.deps.json
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Core\bin\Debug\net7.0\AssistGen.Core.dll
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Core\bin\Debug\net7.0\AssistGen.Core.pdb
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Core\obj\Debug\net7.0\AssistGen.Core.csproj.AssemblyReference.cache
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Core\obj\Debug\net7.0\AssistGen.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Core\obj\Debug\net7.0\AssistGen.Core.AssemblyInfoInputs.cache
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Core\obj\Debug\net7.0\AssistGen.Core.AssemblyInfo.cs
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Core\obj\Debug\net7.0\AssistGen.Core.csproj.CoreCompileInputs.cache
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Core\obj\Debug\net7.0\AssistGen.Core.dll
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Core\obj\Debug\net7.0\refint\AssistGen.Core.dll
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Core\obj\Debug\net7.0\AssistGen.Core.pdb
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Core\obj\Debug\net7.0\ref\AssistGen.Core.dll

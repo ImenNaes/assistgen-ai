@@ -1,0 +1,15 @@
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\bin\Debug\net7.0\AssistGen.Infrastructure.deps.json
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\bin\Debug\net7.0\AssistGen.Infrastructure.dll
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\bin\Debug\net7.0\AssistGen.Infrastructure.pdb
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\bin\Debug\net7.0\AssistGen.Core.dll
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\bin\Debug\net7.0\AssistGen.Core.pdb
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\obj\Debug\net7.0\AssistGen.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\obj\Debug\net7.0\AssistGen.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\obj\Debug\net7.0\AssistGen.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\obj\Debug\net7.0\AssistGen.Infrastructure.AssemblyInfo.cs
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\obj\Debug\net7.0\AssistGen.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\obj\Debug\net7.0\AssistGen.Infrastructure.csproj.CopyComplete
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\obj\Debug\net7.0\AssistGen.Infrastructure.dll
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\obj\Debug\net7.0\refint\AssistGen.Infrastructure.dll
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\obj\Debug\net7.0\AssistGen.Infrastructure.pdb
+C:\Users\naesi\source\repos\AssistGenAI\AssistGen.Infrastructure\obj\Debug\net7.0\ref\AssistGen.Infrastructure.dll
